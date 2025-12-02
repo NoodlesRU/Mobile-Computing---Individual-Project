@@ -24,7 +24,6 @@ export default function DevTestScreen() {
   const [showDropdown, setShowDropdown] = useState(false);
   const mainScrollRef = useRef<any>(null);
   const [summaryY, setSummaryY] = useState<number | null>(null);
-  //const sampleArticle = `OpenAI released a new model that simplifies many natural language tasks. The model shows strong performance across summarization, question-answering, and code generation tasks. Developers are experimenting with it to build new productivity tools.`;
 
   async function handleFetchNews() {
     setLoading(true);
