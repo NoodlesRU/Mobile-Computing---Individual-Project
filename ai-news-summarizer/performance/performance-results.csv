@@ -1,0 +1,7 @@
+Test,Attempt,Time (ms),Status,Details
+PT-01 News Retrieval,1,354.67,PASS,"19 articles returned"
+PT-01 News Retrieval,2,78.44,PASS,"19 articles returned"
+PT-01 News Retrieval,3,76.78,PASS,"19 articles returned"
+PT-02 Gemini Summary,1,15193.92,PASS,"296 characters generated"
+PT-02 Gemini Summary,2,22327.34,PASS,"288 characters generated"
+PT-02 Gemini Summary,3,16969.90,PASS,"298 characters generated"
